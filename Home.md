@@ -21,7 +21,7 @@ I will be using a Raspberry Pi 4 B and a BME280 sensor to log the environmental 
 
 ## Open Source Projects Used
 
-I used the [Bose SensorApi] (https://github.com/boschsensortec/BME280_SensorAPI) opensource project
+I used the [Bose SensorApi](https://github.com/boschsensortec/BME280_SensorAPI) opensource project
 
 ## Previously Discussed Content
 
@@ -37,9 +37,9 @@ N/A
 
 ## Source Code Organization
 
-Buildroot will be hosted at [cu-ecen-aeld/final-project-juanbarragancu] (https://github.com/cu-ecen-aeld/final-project-juanbarragancu)
-Sensor data logging application and device driver code will be hosted at [juanbarragancu/final-project-code-juanbarragan] (https://github.com/juanbarragancu/final-project-code-juanbarragancu)
+Buildroot will be hosted at [cu-ecen-aeld/final-project-juanbarragancu](https://github.com/cu-ecen-aeld/final-project-juanbarragancu)
+Sensor data logging application and device driver code will be hosted at [juanbarragancu/final-project-code-juanbarragan](https://github.com/juanbarragancu/final-project-code-juanbarragancu)
 
 ## Schedule Page
 
-[Project schedule] https://github.com/users/juanbarragancu/projects/3/views/1
+[Project schedule](https://github.com/users/juanbarragancu/projects/3/views/1)
